@@ -18,6 +18,11 @@
 # Inherit from the proprietary version
 -include vendor/samsung/core33g/BoardConfigVendor.mk
 
+# The shared init library is for Core Prime variants and does not recognize
+# the SM-T113 bootloader. Product properties provide the target identity.
+TARGET_UNIFIED_DEVICE := false
+TARGET_INIT_VENDOR_LIB :=
+
 # Bootloader
 TARGET_BOOTLOADER_BOARD_NAME := sc7730s
 
@@ -60,7 +65,7 @@ TARGET_SCREEN_HEIGHT := 1024
 TARGET_SCREEN_WIDTH := 600
 
 # Assert
-TARGET_OTA_ASSERT_DEVICE := SM-G360H,SM-G360HU,core33g,core33gdd,core33gdx,goyave
+TARGET_OTA_ASSERT_DEVICE := goyave,goyavewifi,core33g,SM-T113,SM-T113NU
 
 # Gralloc
 TARGET_UPDATED_MALI := true

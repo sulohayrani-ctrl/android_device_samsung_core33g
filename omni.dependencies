@@ -1,0 +1,44 @@
+[
+  {
+    "remote": "github",
+    "repository": "pstglia/android_device_samsung_scx35-common",
+    "target_path": "device/samsung/scx35-common",
+    "revision": "T113NU_COM_A_MAO_NO_BOLSO"
+  },
+  {
+    "remote": "github",
+    "repository": "pstglia/android_device_samsung_scx30g-common",
+    "target_path": "device/samsung/scx30g-common",
+    "revision": "T113NU_COM_A_MAO_NO_BOLSO"
+  },
+  {
+    "remote": "github",
+    "repository": "pstglia/android_vendor_samsung_scx30g-common",
+    "target_path": "vendor/samsung/scx30g-common",
+    "revision": "T113NU_COM_A_MAO_NO_BOLSO"
+  },
+  {
+    "remote": "github",
+    "repository": "pstglia/android_vendor_samsung_core33g",
+    "target_path": "vendor/samsung/core33g",
+    "revision": "T113NU_COM_A_MAO_NO_BOLSO"
+  },
+  {
+    "remote": "github",
+    "repository": "TeamButter/android_device_samsung_sprd-common",
+    "target_path": "device/samsung/sprd-common",
+    "revision": "cm-14.1"
+  },
+  {
+    "remote": "github",
+    "repository": "grandneove3g/android_hardware_sprd",
+    "target_path": "hardware/sprd",
+    "revision": "cm-14.1"
+  },
+  {
+    "remote": "omnirom",
+    "repository": "android_external_stlport",
+    "target_path": "external/stlport",
+    "revision": "android-7.1"
+  }
+]
